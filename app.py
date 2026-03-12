@@ -6,11 +6,11 @@ import pandas as pd
 
 # --- 1. КОНФИГУРАЦИЯ ---
 # Вставь сюда свои данные из Supabase
-SUPABASE_URL = "ТВОЙ_URL"
-SUPABASE_KEY = "ТВОЙ_КЛЮЧ"
+SUPABASE_URL = "https://vwbdaizxjpdedanjpkyk.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ3YmRhaXp4anBkZWRhbmpwa3lrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMxNjU5NjcsImV4cCI6MjA4ODc0MTk2N30.x64TZV37jM4l6Mg4Cf1NrefOi_47kYv4_OByXiXZq7M"
 # Данные Telegram
-TG_TOKEN = "ТВОЙ_ТОКЕН"
-MY_CHAT_ID = "ТВОЙ_ЧАТ_ID"
+TG_TOKEN = "8601324963:AAG56qAbiC1X5a03nBIC2WLRMRjMrH_L0O8"
+MY_CHAT_ID = "6932421968"
 
 # Инициализация Supabase
 try:
@@ -78,7 +78,7 @@ with st.sidebar:
 # --- 4. ЭКРАНЫ ПРИЛОЖЕНИЯ ---
 
 if not st.session_state.user:
-    st.title("Добро пожаловать!")
+    st.title("Ю.M.Cosmetology")
     t1, t2 = st.tabs(["🔑 Вход", "📝 Регистрация"])
     
     with t1:
